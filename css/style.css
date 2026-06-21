@@ -1,0 +1,472 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    background:#ff5200;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 85px;
+}
+
+.logo img{
+    width:120px;
+}
+
+header ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+header ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+header ul li:nth-child(3) a{
+    border:1px solid white;
+    padding:10px 15px;
+    border-radius:10px;
+}
+
+header ul li:nth-child(4) a{
+    background:black;
+    padding:10px 15px;
+    border-radius:10px;
+}
+
+/* HERO SECTION */
+
+main{
+    position:relative;
+}
+
+.hero{
+    background:#ff5200;
+    min-height:700px;
+    text-align:center;
+    padding-top:60px;
+    position:relative;
+}
+
+/* SIDE IMAGES */
+
+.veggies{
+    position:absolute;
+    left:0;
+    top:80px;
+    z-index:2;
+}
+
+.veggies img{
+    width:250px;
+}
+
+.sushi{
+    position:absolute;
+    right:0;
+    top:80px;
+    z-index:2;
+}
+
+.sushi img{
+    width:250px;
+}
+
+/* TITLE */
+
+.hero h1{
+    color:white;
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:35px;
+}
+
+/* SEARCH */
+
+form{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+form input{
+    width:350px;
+    height:55px;
+    border:none;
+    border-radius:15px;
+    padding:0 15px;
+    font-size:15px;
+    outline:none;
+}
+
+/* TOP CARDS */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:50px;
+}
+
+.cards a{
+    text-decoration:none;
+}
+
+.card{
+    width:260px;
+    height:160px;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    color:black;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#666;
+}
+
+/* FOOD SECTION */
+
+section:nth-of-type(2){
+    padding:60px 80px;
+    background:rgb(250, 250, 250);
+}
+
+section:nth-of-type(2) h2{
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.foods{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+    gap:30px;
+}
+
+.foods a{
+    text-decoration:none;
+    color:black;
+}
+
+.food{
+    text-align:center;
+    transition:.3s;
+}
+
+.food:hover{
+    transform:scale(1.08);
+}
+
+.food img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+.food p{
+    margin-top:10px;
+    font-size:17px;
+}
+
+/* ==========================
+   FOOD SECTION
+========================== */
+
+section:nth-of-type(2){
+    padding:60px 80px;
+    background:white;
+}
+
+section:nth-of-type(2) h2{
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.foods{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+    gap:30px;
+}
+
+.foods a{
+    text-decoration:none;
+    color:black;
+}
+
+.food{
+    text-align:center;
+    transition:.3s;
+}
+
+.food:hover{
+    transform:scale(1.08);
+}
+
+.food img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+.food p{
+    margin-top:10px;
+    font-size:17px;
+}
+
+/* ==========================
+   GROCERY SECTION
+========================== */
+
+.grocires{
+    padding:60px 80px;
+    background:#fff;
+}
+
+.grocires h2{
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+.grocires{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:25px;
+}
+
+.grocires h2{
+    grid-column:1/-1;
+}
+
+.grocires a{
+    text-decoration:none;
+    color:black;
+}
+
+.grocrie{
+    background:#f8f8f8;
+    border-radius:18px;
+    text-align:center;
+    padding:15px;
+    transition:.3s;
+}
+
+.grocrie:hover{
+    transform:translateY(-5px);
+}
+
+.grocrie img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+.grocrie p{
+    font-size:15px;
+    margin-top:5px;
+}
+
+/* ==========================
+   APP DOWNLOAD BANNER
+========================== */
+
+main > div:last-of-type{
+    width:100%;
+    background:white;
+    text-align:center;
+    padding:40px 0;
+}
+
+main > div:last-of-type img{
+    width:90%;
+    max-width:1200px;
+    border-radius:15px;
+}
+
+/* CITIES SECTION */
+
+section:last-of-type{
+    padding:60px 30px;
+    background:#f5f5f6;
+}
+
+section:last-of-type h2{
+    font-size:32px;
+    margin-bottom:25px;
+    color:#282c3f;
+}
+
+section:last-of-type{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:16px;
+}
+
+section:last-of-type h2{
+    grid-column:1/-1;
+}
+
+section:last-of-type a{
+    text-decoration:none;
+}
+
+.citi{
+    height:58px;
+    border:1px solid #d4d5d9;
+    border-radius:12px;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.25s;
+}
+
+.citi:hover{
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+    transform:translateY(-2px);
+}
+
+.citi p{
+    color:#3d4152;
+    font-size:14px;
+    font-weight:500;
+    text-align:center;
+}
+
+/* SHOW MORE BUTTON */
+
+.show-more{
+    color:#ff5200 !important;
+    font-weight:700;
+}
+
+/* TABLET */
+
+@media(max-width:992px){
+
+    section:last-of-type{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    section:last-of-type{
+        grid-template-columns:1fr;
+        padding:40px 15px;
+    }
+
+    section:last-of-type h2{
+        font-size:24px;
+    }
+}
+
+/* FOOTER */
+
+footer{
+    background:#ececec;
+    text-align:center;
+    padding:40px;
+}
+
+footer img{
+    width:120px;
+}
+
+footer p{
+    margin-top:10px;
+    color:#fffdfd;
+}
+
+/* TABLET */
+
+@media(max-width:1024px){
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .veggies img,
+    .sushi img{
+        width:180px;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    header ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        min-height:auto;
+        padding:40px 15px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .veggies,
+    .sushi{
+        display:none;
+    }
+
+    form input{
+        width:90%;
+    }
+
+    .card{
+        width:90%;
+        max-width:300px;
+    }
+
+    section:nth-of-type(2){
+        padding:40px 20px;
+    }
+
+    .foods{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .food img{
+        width:90px;
+        height:90px;
+    }
+}
